@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luan Exchange</title>
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px 15px;
+        }
+        h1 {
+            color: #00d4aa;
+        }
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 400px;
+            margin: 30px auto;
+        }
+        button {
+            background: #00d4aa;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>LUAN EXCHANGE</h1>
+    <div class="card">
+        <h2>Bem-vindo!</h2>
+        <p>Sua plataforma de câmbio está chegando.</p>
+        <button onclick="alert('Bem-vindo à Luan Exchange!')">
+            Começar
+        </button>
+    </div>
+</body>
+</html>
